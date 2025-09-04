@@ -1,4 +1,4 @@
-Contains original (docx) and converted (html) Templates for @lexa/tiptap
+Contains original (docx) and converted (html) Templates for @tiptap
 Repository is eventually going to be reconciled and cloned into backend 
 & requested through REST call, or either created into its own service
 
